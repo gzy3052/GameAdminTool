@@ -1,0 +1,1 @@
+# GameAdminTool 管理员息: 询厕管理后送
